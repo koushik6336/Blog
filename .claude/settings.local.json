@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ExecutionPolicy -List)",
+      "PowerShell(Set-ExecutionPolicy RemoteSigned -Scope CurrentUser -Force)"
+    ]
+  }
+}
